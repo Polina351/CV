@@ -1,0 +1,10 @@
+.education-info {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+}
+.education-item {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}

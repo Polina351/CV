@@ -1,0 +1,11 @@
+:host {
+  display: flex;
+  border-radius: 50%;
+  width: 200px;
+  height: 200px;
+  border: 7px solid var(--dark-text);
+  background-image: url("/avatar.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}

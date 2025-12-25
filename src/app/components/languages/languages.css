@@ -1,0 +1,10 @@
+.language {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.language-item {
+  display: flex;
+  gap: 10px;
+}

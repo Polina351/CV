@@ -1,0 +1,9 @@
+<app-article-title
+  [title]=" 'Skills' "
+  [isDark]="true"
+/>
+<ul>
+  @for (skill of skills; track skill) {
+    <li>{{skill}}</li>
+  }
+</ul>

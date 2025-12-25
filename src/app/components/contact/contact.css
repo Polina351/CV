@@ -1,0 +1,11 @@
+.contact {
+  display: flex;
+  gap: 10px;
+}
+
+.contact a {
+  display: flex;
+  align-items: center;
+  padding: 5px;
+  gap: 10px;
+}

@@ -1,0 +1,9 @@
+.portfolio {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.stack {
+  font-size: 0.85rem;
+}

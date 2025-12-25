@@ -1,0 +1,21 @@
+:host {
+  max-width: 1044px;
+  margin: 0 auto;
+  display: flex;
+  min-height: 100vh;
+  font-family: 'Inter', sans-serif;
+}
+
+.left-col {
+  flex: 0 0 300px;
+  background-color: var(--dark-bg);
+  color: var(--dark-text);
+  padding: 40px 25px;
+}
+
+.right-col {
+  flex: 1;
+  background: var(--light-bg);
+  color: var(--light-text);
+  padding: 40px;
+}
